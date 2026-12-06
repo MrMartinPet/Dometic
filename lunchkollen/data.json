@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T14:57:31.564Z",
+  "checkedAt": "2026-12-06T23:24:35.893Z",
   "restaurants": [
     {
       "id": "jives",
@@ -14,12 +14,12 @@
       "daily": true,
       "facebook": "https://www.facebook.com/jivestidaholm/",
       "menu": {
-        "week": 49,
+        "week": 50,
         "year": 2026,
         "days": {
           "Måndag": {
             "dishes": [
-              "stekt kycklingfilé servers med ugnsrostad potatis & dragonsås",
+              "Krämig currygryta med kyckling, paprika och lök serveras med kokt potatis/ ris",
               "Husets fiskgratäng toppad med handskalade räkor och dill serveras med kokt potatis",
               "Extrarätt: pasta med köttfärssås"
             ],
@@ -27,31 +27,31 @@
           },
           "Tisdag": {
             "dishes": [
-              "Stekt fläsk serveras med raggmunk alt. löksås och kokt potatis",
-              "fiskrullader med dill kokta potatis och vitvinssås"
+              "Stekt fläsk serveras med morotspannkaka alt. löksås och kokt potatis",
+              "Dillpanerad fisk serveras med pressad potatis och citronmajonnäs"
             ],
             "dessert": ""
           },
           "Onsdag": {
             "dishes": [
               "Fläskschnitzel serveras med sekt potatis, bearnaise, skysås & gröna ärtor",
-              "Bakad sej med champinjoner och purjolök serveras med kokt potatis & citronsås"
+              "Bakad sejfilé med fänkål serveras med potatispuré & vitvinssås"
             ],
             "dessert": ""
           },
           "Torsdag": {
             "dishes": [
-              "Helstekt fläskfilé serveras med krämig svampsås & kokt potatis",
-              "stekt strömming med skirat smör & potatispuré och lingon"
+              "Köttfärslimpa serveras med kokt potatis, gräddsås och lingon",
+              "Spenatfylld spättafilé serveras med kokt potatis och krämig dill citronsås"
             ],
             "dessert": ""
           },
           "Fredag": {
             "dishes": [
-              "Pannbiff med stekt lök, gräddsås och stekt potatis",
+              "Örtbakad benfri kotlett serveras med potatisgratäng och kantarellsås",
               "Fish and chips serveras med husets kalla sås"
             ],
-            "dessert": "Jives kladdkaka"
+            "dessert": "Jives Saffransmums"
           }
         },
         "vegetarian": "pasta med grädde och pesto serveras med toppad soltorkat tomat",
@@ -61,8 +61,8 @@
       },
       "state": "parsed",
       "snapshot": false,
-      "checkedAt": "2026-12-04T14:57:31.564Z",
-      "menuFetchedAt": "2026-12-04T14:57:31.564Z",
+      "checkedAt": "2026-12-06T23:24:35.893Z",
+      "menuFetchedAt": "2026-12-06T23:24:35.893Z",
       "lastFetchError": null,
       "fetchSource": "Webbsida",
       "rank": 1,
@@ -131,11 +131,11 @@
       "imageData": [],
       "imageWeek": 49,
       "imageYear": 2026,
-      "state": "parsed",
-      "snapshot": false,
-      "checkedAt": "2026-12-04T14:57:31.564Z",
+      "state": "snapshot",
+      "snapshot": true,
+      "checkedAt": "2026-12-06T23:24:35.893Z",
       "menuFetchedAt": "2026-12-04T14:57:31.564Z",
-      "lastFetchError": null,
+      "lastFetchError": "Ingen ny verifierad Facebook-meny hittades",
       "rank": 2,
       "upcomingImageData": []
     },
@@ -164,7 +164,7 @@
       "imageYear": 2026,
       "state": "image",
       "snapshot": true,
-      "checkedAt": "2026-12-04T14:57:31.564Z",
+      "checkedAt": "2026-12-06T23:24:35.893Z",
       "menuFetchedAt": "2026-12-01T23:56:37.242Z",
       "lastFetchError": "Ingen ny verifierad Facebook-meny hittades",
       "rank": 3,
@@ -183,7 +183,7 @@
       "daily": false,
       "menu": null,
       "state": "general",
-      "checkedAt": "2026-12-04T14:57:31.564Z",
+      "checkedAt": "2026-12-06T23:24:35.893Z",
       "dessert": "Dessert ingår enligt turistinformationen. Sort anges inte.",
       "includes": "Allmän information – dagens exakta bufférätter och pris är inte bekräftade.",
       "rank": 4,
@@ -203,7 +203,7 @@
       "daily": false,
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-04T14:57:31.564Z",
+      "checkedAt": "2026-12-06T23:24:35.893Z",
       "rank": 5,
       "imageData": [],
       "upcomingImageData": []
@@ -222,7 +222,7 @@
       "facebook": "https://www.facebook.com/fyranhuset/",
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-04T14:57:31.564Z",
+      "checkedAt": "2026-12-06T23:24:35.893Z",
       "rank": 6,
       "imageData": [],
       "upcomingImageData": []
@@ -284,15 +284,16 @@
         "includes": "Dagens soppa , tre varmrätter varav en vegetarisk , ett generöst salladsbord , hembakat bröd och kaka eller dessert samt kaffe .",
         "note": ""
       },
-      "state": "parsed",
-      "snapshot": false,
-      "checkedAt": "2026-12-04T14:57:31.564Z",
+      "state": "snapshot",
+      "snapshot": true,
+      "checkedAt": "2026-12-06T23:24:35.893Z",
       "menuFetchedAt": "2026-12-04T14:57:31.564Z",
-      "lastFetchError": null,
+      "lastFetchError": "Webbsida: HTTP 403 | WordPress-API: visar vecka 49 | Utan cache: HTTP 403",
       "fetchSource": "WordPress-API",
       "rank": 7,
       "imageData": [],
-      "upcomingImageData": []
+      "upcomingImageData": [],
+      "upcomingMenu": null
     },
     {
       "id": "turbinen",
@@ -307,7 +308,7 @@
       "daily": false,
       "menu": null,
       "state": "general",
-      "checkedAt": "2026-12-04T14:57:31.564Z",
+      "checkedAt": "2026-12-06T23:24:35.893Z",
       "images": [
         "https://www.turbinentidaholm.se/images/2026/05/06/meny-2026-pizza-m.m-sommar-rtt.jpg",
         "https://www.turbinentidaholm.se/images/2026/05/06/meny-2026-sommar-mackor-m.m.-rtt.jpg"
@@ -331,7 +332,7 @@
       "daily": false,
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-04T14:57:31.564Z",
+      "checkedAt": "2026-12-06T23:24:35.893Z",
       "rank": 9,
       "imageData": [],
       "upcomingImageData": []
@@ -349,7 +350,7 @@
       "daily": false,
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-04T14:57:31.564Z",
+      "checkedAt": "2026-12-06T23:24:35.893Z",
       "rank": 10,
       "imageData": [],
       "upcomingImageData": []
@@ -367,7 +368,7 @@
       "daily": false,
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-04T14:57:31.564Z",
+      "checkedAt": "2026-12-06T23:24:35.893Z",
       "rank": 11,
       "imageData": [],
       "upcomingImageData": []
@@ -385,7 +386,7 @@
       "daily": false,
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-04T14:57:31.564Z",
+      "checkedAt": "2026-12-06T23:24:35.893Z",
       "rank": 12,
       "imageData": [],
       "upcomingImageData": []
@@ -403,7 +404,7 @@
       "daily": false,
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-04T14:57:31.564Z",
+      "checkedAt": "2026-12-06T23:24:35.893Z",
       "rank": 13,
       "imageData": [],
       "upcomingImageData": []
@@ -422,7 +423,7 @@
       "facebook": "https://www.facebook.com/atitathaifood/",
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-04T14:57:31.564Z",
+      "checkedAt": "2026-12-06T23:24:35.893Z",
       "rank": 14,
       "imageData": [],
       "upcomingImageData": []
