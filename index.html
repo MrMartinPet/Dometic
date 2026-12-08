@@ -63,8 +63,6 @@ h1{margin:0;font-size:34px;letter-spacing:.2px;}
 .app-category{margin-bottom:32px}.category-title{font-size:20px;letter-spacing:.04em;margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line);color:var(--text)}
 
 .presentation-card{max-width:540px;min-height:0}.presentation-card .image-wrap{height:auto;aspect-ratio:16/9}.presentation-card .desc{min-height:0}.presentation-actions{justify-content:flex-start;flex-wrap:wrap}.presentation-actions button{cursor:pointer}.presentation-direct{color:#b4e9ff;font-size:14px;text-underline-offset:3px}#presentationsfilmer{scroll-margin-top:24px}
-#kimDialog{width:min(420px,calc(100% - 32px));}
-#kimPassword{display:block;width:100%;margin-top:8px;}
 </style>
 </head>
 
@@ -131,20 +129,6 @@ h1{margin:0;font-size:34px;letter-spacing:.2px;}
   </video>
   <p id="presentationNote" class="tutorial-note" data-presentation-text="note">English narration and optional English captions. Use full screen for best viewing.</p>
   <p class="tutorial-links"><a href="media/rtm-tidaholm-en.mp4" target="_blank" rel="noopener" data-presentation-text="direct">Open video directly</a></p>
-</dialog>
-
-
-<dialog id="kimDialog" class="tutorial-dialog" aria-labelledby="kimTitle">
-  <form id="kimForm">
-    <h2 id="kimTitle"></h2>
-    <label id="kimLabel" for="kimPassword"></label>
-    <input id="kimPassword" class="search" type="password" autocapitalize="off" spellcheck="false" required aria-describedby="kimError">
-    <p id="kimError" role="status"></p>
-    <div class="actions">
-      <button id="kimOpen" type="submit" class="btn"></button>
-      <button id="kimCancel" type="button" class="btn"></button>
-    </div>
-  </form>
 </dialog>
 
 <script>
@@ -282,56 +266,6 @@ tutorialDialog.addEventListener('close', () => {
   if (tutorialOpener && tutorialOpener.isConnected) tutorialOpener.focus();
 });
 
-
-const kimTexts = {
-  sv: {label:'Lösenord', cancel:'Avbryt', error:'Fel lösenord. Försök igen.'},
-  en: {label:'Password', cancel:'Cancel', error:'Incorrect password. Try again.'},
-  de: {label:'Passwort', cancel:'Abbrechen', error:'Falsches Passwort. Bitte erneut versuchen.'}
-};
-const kimDialog = document.getElementById('kimDialog');
-const kimForm = document.getElementById('kimForm');
-const kimPassword = document.getElementById('kimPassword');
-const kimError = document.getElementById('kimError');
-let kimRequest;
-
-function isKimApp(url) {
-  const {hostname, pathname} = new URL(url, location.href);
-  return hostname === 'mrmartinpet.github.io' &&
-    ['/ergonomicanalysis', '/kim2', '/kim3'].includes(pathname.toLowerCase().replace(/\/+$/, ''));
-}
-
-document.getElementById('appGrid').addEventListener('click', event => {
-  const button = event.target.closest('button[data-kim-url]');
-  if (!button) return;
-  kimRequest = {url: button.dataset.kimUrl};
-  const copy = kimTexts[lang];
-  document.getElementById('kimTitle').textContent = button.dataset.kimName;
-  document.getElementById('kimLabel').textContent = copy.label;
-  document.getElementById('kimCancel').textContent = copy.cancel;
-  document.getElementById('kimOpen').textContent = t(4);
-  kimForm.reset();
-  kimError.textContent = '';
-  kimDialog.showModal();
-  kimPassword.focus();
-});
-document.getElementById('kimCancel').addEventListener('click', () => kimDialog.close());
-kimDialog.addEventListener('close', () => kimForm.reset());
-kimForm.addEventListener('submit', async event => {
-  event.preventDefault();
-  const request = kimRequest;
-  const password = kimPassword.value;
-  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(password));
-  if (!kimDialog.open || request !== kimRequest || password !== kimPassword.value) return;
-  const hex = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
-  if (hex === '691400235224c762d5190b18a3eedd1ae69f6b45ab020fbdbe6380177d10633b') {
-    kimDialog.close();
-    location.assign(request.url);
-    return;
-  }
-  kimError.textContent = kimTexts[lang].error;
-  kimPassword.select();
-});
-
 const categoryLabels={en:{process:'PROCESS OBSERVATIONS',other:'OTHER'},sv:{process:'PROCESSOBSERVATIONER',other:'ÖVRIGT'},de:{process:'PROZESSBEOBACHTUNGEN',other:'SONSTIGES'}};
 function appCategory(app){if(app.category === "other" || app.category === "process")return app.category;const path=new URL(app.url,location.href).pathname.toLowerCase();const otherRepos=['dometicpersonalhandbok','dometic-employee-handbook','funktionsplaneraren','tolkkalibrering','flagg-generator','frekvensanalys'];const names=['personalhandbok','funktionsplaneraren','tolkkalibrering','flagg-generator','flagg generator','frekvensanalys'];return otherRepos.some(repo=>path.split('/').includes(repo))||names.includes(app.name.toLowerCase().trim())?'other':'process';}
 function render(list){
@@ -347,7 +281,6 @@ function render(list){
     const name = safeText(app.name);
     const desc = safeText(app.desc);
     let target=app.url;if(/\/(20CycleCheck|steptimer|Dometic-AnalyzeMovements)\//i.test(target)){const u=new URL(target);u.searchParams.set('lang',lang);target=u.href;}const url = safeText(target);
-    const kim = isKimApp(original.url);
     const img = safeText(original.image || imagePath(original.name));
     const hasTutorial = new URL(original.url, location.href).pathname.replace(/\/$/, '').toLowerCase() === '/20cyclecheck';
     const videoText = tutorialTexts[lang];
@@ -364,9 +297,9 @@ function render(list){
           <h3 class="app-title">${name}</h3>
           <div class="desc">${desc}</div>
           <div class="actions">
-            ${kim ? `<button class="btn" type="button" data-kim-url="${url}" data-kim-name="${name}" aria-haspopup="dialog">${t(4)}</button>` : `<a class="btn" href="${url}" target="_blank" rel="noopener">${t(4)}</a>`}
+            <a class="btn" href="${url}" target="_blank" rel="noopener">${t(4)}</a>
             ${tutorialButton}
-            <span class="linktext">${kim ? '' : url.replace(/^https?:\/\//,'')}</span>
+            <span class="linktext">${url.replace(/^https?:\/\//,'')}</span>
           </div>
         </div>
       </article>`;
