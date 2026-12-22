@@ -1,6 +1,6 @@
 {
-  "revision": "2026-12-21",
-  "added": 0,
+  "revision": "2026-12-22",
+  "added": 4,
   "stories": [
     {
       "category": "industry",
@@ -536,6 +536,69 @@
         }
       ],
       "family": "Climate & ventilation"
+    },
+    {
+      "id": "story-6ee05ca096ee4cbb63c0",
+      "category": "industry",
+      "family": "Vehicle market",
+      "market": "China",
+      "date": "2026-12-22",
+      "title": "多重补贴叠加，活动截至 12 月 28 日！卫航房车年终厂价直补活动开启",
+      "summary": "",
+      "links": [
+        {
+          "name": "21RV",
+          "url": "https://www.21rv.com/c/dcl2gbrjn7vs73a13fr0"
+        }
+      ],
+      "language": "zh-CN"
+    },
+    {
+      "id": "story-38261d7872de69c2e748",
+      "category": "industry",
+      "family": "Vehicle market",
+      "market": "Europe",
+      "date": "2026-12-22",
+      "title": "European Parliament votes in favour of tachograph exemption for motorhomes",
+      "summary": "",
+      "links": [
+        {
+          "name": "Aboutcamp BtoB",
+          "url": "https://www.aboutcampbtob.eu/european-parliament-votes-in-favour-of-tachograph-exemption-for-motorhomes/"
+        }
+      ]
+    },
+    {
+      "id": "story-a94c474f5867c1a7e4ef",
+      "category": "industry",
+      "family": "Vehicle market",
+      "market": "Germany",
+      "date": "2026-12-22",
+      "title": "Hier steht der Hund im Mittelpunkt! Ford-Campervan für Hunde & Menschen",
+      "summary": "",
+      "links": [
+        {
+          "name": "promobil",
+          "url": "https://www.promobil.de/neuheiten/platz-fuer-zwei-hunde-ford-transit-von-drifter-vans/"
+        }
+      ],
+      "language": "de"
+    },
+    {
+      "id": "story-938be5a395294e69b177",
+      "category": "industry",
+      "family": "Vehicle market",
+      "market": "Germany",
+      "date": "2026-12-22",
+      "title": "Für Paare & Familien: 4 Wohnwagen mit Preisvorteil bei Hobby",
+      "summary": "",
+      "links": [
+        {
+          "name": "promobil",
+          "url": "https://www.promobil.de/wohnwagen/neuheiten/hobby-60-years-edition-vier-caravans-mit-jubilaeums-extras/"
+        }
+      ],
+      "language": "de"
     },
     {
       "id": "story-7c64475b1da358ac1159",
@@ -2062,8 +2125,8 @@
     }
   ],
   "marketChecks": {
-    "China": "2026-12-21T15:21:32.412030+00:00",
-    "Europe": "2026-12-21T15:21:32.412030+00:00"
+    "China": "2026-12-22T13:19:41.826382+00:00",
+    "Europe": "2026-12-22T13:19:41.826382+00:00"
   },
-  "lastScan": "2026-12-21T15:21:32.412030+00:00"
+  "lastScan": "2026-12-22T13:19:41.826382+00:00"
 }
