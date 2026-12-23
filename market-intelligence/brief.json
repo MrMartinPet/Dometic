@@ -1,6 +1,6 @@
 {
-  "revision": "2026-12-22",
-  "added": 4,
+  "revision": "2026-12-23",
+  "added": 1,
   "stories": [
     {
       "category": "industry",
@@ -536,6 +536,21 @@
         }
       ],
       "family": "Climate & ventilation"
+    },
+    {
+      "id": "story-661756c163751f2de775",
+      "category": "industry",
+      "family": "Vehicle market",
+      "market": "Europe",
+      "date": "2026-12-23",
+      "title": "Weaker RV retail demand highlighted in Winnebago Industries Q1 report",
+      "summary": "",
+      "links": [
+        {
+          "name": "Aboutcamp BtoB",
+          "url": "https://www.aboutcampbtob.eu/weaker-rv-retail-demand-highlighted-in-winnebago-industries-q1-report/"
+        }
+      ]
     },
     {
       "id": "story-6ee05ca096ee4cbb63c0",
@@ -2125,8 +2140,8 @@
     }
   ],
   "marketChecks": {
-    "China": "2026-12-22T13:19:41.826382+00:00",
-    "Europe": "2026-12-22T13:19:41.826382+00:00"
+    "China": "2026-12-23T12:58:19.937902+00:00",
+    "Europe": "2026-12-23T12:58:19.937902+00:00"
   },
-  "lastScan": "2026-12-22T13:19:41.826382+00:00"
+  "lastScan": "2026-12-23T12:58:19.937902+00:00"
 }
