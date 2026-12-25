@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-24",
+  "revision": "2026-12-25",
   "added": 2,
   "stories": [
     {
@@ -536,6 +536,38 @@
         }
       ],
       "family": "Climate & ventilation"
+    },
+    {
+      "id": "story-923417ea7db5d812cb96",
+      "category": "industry",
+      "family": "Vehicle market",
+      "market": "Germany",
+      "date": "2026-12-24",
+      "title": "12 Streamingtipps gegen das Campingfernweh",
+      "summary": "",
+      "links": [
+        {
+          "name": "promobil",
+          "url": "https://www.promobil.de/weitere-ratgeber/camping-auf-dem-sofa-filme-und-serien-fuer-die-weihnachtszeit/"
+        }
+      ],
+      "language": "de"
+    },
+    {
+      "id": "story-be3af893296265274587",
+      "category": "industry",
+      "family": "Vehicle market",
+      "market": "Germany",
+      "date": "2026-12-24",
+      "title": "500-Kilo-Luftbett: Aufblas-Faltcaravan für 7 Personen - Opus Cirro (2027)",
+      "summary": "",
+      "links": [
+        {
+          "name": "promobil",
+          "url": "https://www.promobil.de/wohnwagen/neuheiten/sieben-schlafplaetze-nur-mit-anbau-opus-cirro-ab-2027/"
+        }
+      ],
+      "language": "de"
     },
     {
       "id": "story-a56f00dcb7cc4d97066f",
@@ -2172,8 +2204,8 @@
     }
   ],
   "marketChecks": {
-    "China": "2026-12-24T13:04:24.289493+00:00",
-    "Europe": "2026-12-24T13:04:24.289493+00:00"
+    "China": "2026-12-25T12:55:49.188517+00:00",
+    "Europe": "2026-12-25T12:55:49.188517+00:00"
   },
-  "lastScan": "2026-12-24T13:04:24.289493+00:00"
+  "lastScan": "2026-12-25T12:55:49.188517+00:00"
 }
