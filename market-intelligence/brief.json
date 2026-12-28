@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-27",
+  "revision": "2026-12-28",
   "added": 2,
   "stories": [
     {
@@ -536,6 +536,38 @@
         }
       ],
       "family": "Climate & ventilation"
+    },
+    {
+      "id": "story-e74a9a989c95847d98b8",
+      "category": "industry",
+      "family": "Vehicle market",
+      "market": "Germany",
+      "date": "2026-12-28",
+      "title": "Türkischer Mini-Familien-Wohnwagen ab 19.999 Euro kommt nach Deutschland",
+      "summary": "",
+      "links": [
+        {
+          "name": "promobil",
+          "url": "https://www.promobil.de/wohnwagen/neuheiten/vail-300-x-im-test-check-der-4-86-meter-mini-wohnwagen-kommt-nach-deutschland/"
+        }
+      ],
+      "language": "de"
+    },
+    {
+      "id": "story-e4c03cfcb20375a6b317",
+      "category": "industry",
+      "family": "Vehicle market",
+      "market": "Germany",
+      "date": "2026-12-27",
+      "title": "Hallo Fernweh und Reiselust: Die Top 5 Camper-Videos 2026",
+      "summary": "",
+      "links": [
+        {
+          "name": "promobil",
+          "url": "https://www.promobil.de/weitere-ratgeber/die-5-top-videos-2026-diese-campingideen-lohnen-einen-zweiten-blick/"
+        }
+      ],
+      "language": "de"
     },
     {
       "id": "story-f36840e704212e16130c",
@@ -2252,8 +2284,8 @@
     }
   ],
   "marketChecks": {
-    "China": "2026-12-27T13:16:35.731398+00:00",
-    "Europe": "2026-12-27T13:16:35.731398+00:00"
+    "China": "2026-12-28T15:21:17.268041+00:00",
+    "Europe": "2026-12-28T15:21:17.268041+00:00"
   },
-  "lastScan": "2026-12-27T13:16:35.731398+00:00"
+  "lastScan": "2026-12-28T15:21:17.268041+00:00"
 }
