@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T21:27:47.769Z",
+  "checkedAt": "2026-12-28T14:25:51.070Z",
   "restaurants": [
     {
       "id": "jives",
@@ -14,61 +14,6 @@
       "daily": true,
       "facebook": "https://www.facebook.com/jivestidaholm/",
       "menu": {
-        "week": 52,
-        "year": 2026,
-        "days": {
-          "Måndag": {
-            "dishes": [
-              "Köttbullar serveras med potatismos , gräddsås och lingonsylt",
-              "Husets fiskgratäng toppad med handskalade räkor och dill serveras med kokt potatis",
-              "Extrarätt: Krämig pasta med strimlat fläsk och grönpepparsås"
-            ],
-            "dessert": ""
-          },
-          "Tisdag": {
-            "dishes": [
-              "Stekt fläsk serveras med morotspannkaka alt. löksås och kokt potatis",
-              "Pankostekt fisk serveras med kokt potatis och dillkräm"
-            ],
-            "dessert": ""
-          },
-          "Onsdag": {
-            "dishes": [
-              "Fläsk schnitzel serveras med stekt potatis , bearnaisesås, skysås &ärtor",
-              "Bakad sej serveras med kokt potatis och vitvinssås"
-            ],
-            "dessert": ""
-          },
-          "Torsdag": {
-            "dishes": [
-              "STÄNGT",
-              "JULAFTON"
-            ],
-            "dessert": ""
-          },
-          "Fredag": {
-            "dishes": [
-              "STÄNGT",
-              "JULDAGEN"
-            ],
-            "dessert": ""
-          }
-        },
-        "vegetarian": "club sandwich serveras med haloumi, pommes och aioli",
-        "price": 139,
-        "includes": "måltidsdryck, kaffe & kaka",
-        "note": "Fredagsdessert ingår inte vid avhämtning eller utkörning."
-      },
-      "state": "snapshot",
-      "snapshot": true,
-      "checkedAt": "2026-12-27T21:27:47.769Z",
-      "menuFetchedAt": "2026-12-25T19:21:06.442Z",
-      "lastFetchError": "Nästa veckas meny hittad, aktuell vecka saknas",
-      "fetchSource": "Webbsida",
-      "rank": 1,
-      "imageData": [],
-      "upcomingImageData": [],
-      "upcomingMenu": {
         "week": 53,
         "year": 2026,
         "days": {
@@ -113,7 +58,16 @@
         "price": 139,
         "includes": "måltidsdryck, kaffe & kaka",
         "note": "Fredagsdessert ingår inte vid avhämtning eller utkörning."
-      }
+      },
+      "state": "parsed",
+      "snapshot": false,
+      "checkedAt": "2026-12-28T14:25:51.070Z",
+      "menuFetchedAt": "2026-12-28T14:25:51.070Z",
+      "lastFetchError": null,
+      "fetchSource": "Webbsida",
+      "rank": 1,
+      "imageData": [],
+      "upcomingImageData": []
     },
     {
       "id": "ehns",
@@ -180,7 +134,7 @@
       "imageYear": 2026,
       "state": "snapshot",
       "snapshot": true,
-      "checkedAt": "2026-12-27T21:27:47.769Z",
+      "checkedAt": "2026-12-28T14:25:51.070Z",
       "menuFetchedAt": "2026-12-18T17:44:32.390Z",
       "lastFetchError": "Ingen ny verifierad Facebook-meny hittades",
       "rank": 2,
@@ -199,29 +153,23 @@
       "daily": true,
       "facebook": "https://www.facebook.com/lafamigliatidaholm/",
       "menu": null,
-      "week": 52,
-      "publishedAt": "2026-12-20T19:35:54.000Z",
+      "week": 53,
+      "publishedAt": "2026-12-27T19:00:31.000Z",
       "includes": "",
       "hours": "",
-      "postUrl": "https://www.facebook.com/lafamigliatidaholm/posts/pfbid02uvv4nP15HUhHEdn3onw9xVaJEKQ7fgTkhSgtuiAmFTzubZGSsmvTSgqfEuRbPNHCl/",
+      "postUrl": "https://www.facebook.com/lafamigliatidaholm/posts/pfbid02d35qzz5XK2vxaDsiiEWZKMPyRqVrdD9RChHzuwQJHEFCv2L3P4YsBEU8fFX7JvKql/",
       "imageData": [
-        "images/lafamiglia-2026-w52-1-c9308ee9ebe6.jpg"
+        "images/lafamiglia-2026-w53-1-cbe679bffca8.jpg"
       ],
-      "imageWeek": 52,
+      "imageWeek": 53,
       "imageYear": 2026,
       "state": "image",
       "snapshot": false,
-      "checkedAt": "2026-12-27T21:27:47.769Z",
-      "menuFetchedAt": "2026-12-25T19:21:06.442Z",
+      "checkedAt": "2026-12-28T14:25:51.070Z",
+      "menuFetchedAt": "2026-12-28T14:25:51.070Z",
       "lastFetchError": null,
       "rank": 3,
-      "upcomingImageData": [
-        "images/lafamiglia-2026-w53-1-cbe679bffca8.jpg"
-      ],
-      "upcomingMenu": null,
-      "upcomingImageWeek": 53,
-      "upcomingImageYear": 2026,
-      "upcomingPostUrl": "https://www.facebook.com/lafamigliatidaholm/posts/pfbid0ZfbfNxiuHMtPab1kEntd26LusgR2ae5P5jzELoJ2AB454EfyviaC4fXy4VAxm4eTl/"
+      "upcomingImageData": []
     },
     {
       "id": "thaipalatset",
@@ -236,7 +184,7 @@
       "daily": false,
       "menu": null,
       "state": "general",
-      "checkedAt": "2026-12-27T21:27:47.769Z",
+      "checkedAt": "2026-12-28T14:25:51.070Z",
       "dessert": "Dessert ingår enligt turistinformationen. Sort anges inte.",
       "includes": "Allmän information – dagens exakta bufférätter och pris är inte bekräftade.",
       "rank": 4,
@@ -256,7 +204,7 @@
       "daily": false,
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-27T21:27:47.769Z",
+      "checkedAt": "2026-12-28T14:25:51.070Z",
       "rank": 5,
       "imageData": [],
       "upcomingImageData": []
@@ -275,7 +223,7 @@
       "facebook": "https://www.facebook.com/fyranhuset/",
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-27T21:27:47.769Z",
+      "checkedAt": "2026-12-28T14:25:51.070Z",
       "rank": 6,
       "imageData": [],
       "upcomingImageData": []
@@ -339,7 +287,7 @@
       },
       "state": "snapshot",
       "snapshot": true,
-      "checkedAt": "2026-12-27T21:27:47.769Z",
+      "checkedAt": "2026-12-28T14:25:51.070Z",
       "menuFetchedAt": "2026-12-18T11:24:26.376Z",
       "lastFetchError": "Webbsida: HTTP 403 | WordPress-API: visar vecka 1 | Utan cache: HTTP 403",
       "fetchSource": "WordPress-API",
@@ -361,7 +309,7 @@
       "daily": false,
       "menu": null,
       "state": "general",
-      "checkedAt": "2026-12-27T21:27:47.769Z",
+      "checkedAt": "2026-12-28T14:25:51.070Z",
       "images": [
         "https://www.turbinentidaholm.se/images/2026/05/06/meny-2026-pizza-m.m-sommar-rtt.jpg",
         "https://www.turbinentidaholm.se/images/2026/05/06/meny-2026-sommar-mackor-m.m.-rtt.jpg"
@@ -385,7 +333,7 @@
       "daily": false,
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-27T21:27:47.769Z",
+      "checkedAt": "2026-12-28T14:25:51.070Z",
       "rank": 9,
       "imageData": [],
       "upcomingImageData": []
@@ -403,7 +351,7 @@
       "daily": false,
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-27T21:27:47.769Z",
+      "checkedAt": "2026-12-28T14:25:51.070Z",
       "rank": 10,
       "imageData": [],
       "upcomingImageData": []
@@ -421,7 +369,7 @@
       "daily": false,
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-27T21:27:47.769Z",
+      "checkedAt": "2026-12-28T14:25:51.070Z",
       "rank": 11,
       "imageData": [],
       "upcomingImageData": []
@@ -439,7 +387,7 @@
       "daily": false,
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-27T21:27:47.769Z",
+      "checkedAt": "2026-12-28T14:25:51.070Z",
       "rank": 12,
       "imageData": [],
       "upcomingImageData": []
@@ -457,7 +405,7 @@
       "daily": false,
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-27T21:27:47.769Z",
+      "checkedAt": "2026-12-28T14:25:51.070Z",
       "rank": 13,
       "imageData": [],
       "upcomingImageData": []
@@ -476,7 +424,7 @@
       "facebook": "https://www.facebook.com/atitathaifood/",
       "state": "general",
       "menu": null,
-      "checkedAt": "2026-12-27T21:27:47.769Z",
+      "checkedAt": "2026-12-28T14:25:51.070Z",
       "rank": 14,
       "imageData": [],
       "upcomingImageData": []
